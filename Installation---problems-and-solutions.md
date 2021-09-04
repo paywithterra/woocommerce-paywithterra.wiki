@@ -1,4 +1,5 @@
 ## New payment method PaywithTerra is not displayed
+**Question**
 I installed the plugin and I see it in the WordPress plugin list.  
 But the new payment method PaywithTerra is not displayed in the WooCommerce settings
 
