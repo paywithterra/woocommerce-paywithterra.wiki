@@ -6,7 +6,7 @@ But the new payment method PaywithTerra is not displayed in the WooCommerce sett
 **Answer**  
 The most likely scenario is that the wrong archive was used for the installation.  
 All our [releases](https://github.com/paywithterra/woocommerce-paywithterra/releases/latest) comes with 3 archives:  
-✅ **woocommerce-paywithterra-export.zip** 👈   
+✅ **paywithterra-payment-gateway.vX.Y.Z.zip** 👈   
 ⛔️ Source code (zip)   
 ⛔️ Source code (tar.gz)   
 
